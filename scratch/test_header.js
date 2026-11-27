@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e6321cb96fce09129431ac2695b8e1e906e38a9f9a6fc141a7154b5e537d9baf
-size 435
+const fs = require('fs');
+const html = fs.readFileSync('index.html', 'utf8');
+
+const headerMatch = html.match(/<header[\s\S]*?<\/header>/)[0];
+// Strip comments
+const headerNoComments = headerMatch.replace(/<!--[\s\S]*?-->/g, '');
+const hasWaInHeader = headerNoComments.includes('WhatsApp') || headerNoComments.includes('wa.me');
+console.log('¿Hay botón de WhatsApp en la cabecera real?:', hasWaInHeader ? 'SÍ' : 'NO (Eliminado)');

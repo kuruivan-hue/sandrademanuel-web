@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:62ec6f702a22e8b759cbab13675397165915f0631c4c010a8da0b927cc39bbb5
-size 431
+const path = require('path');
+const sharp = require('sharp');
+
+async function extractTitle() {
+  // Crop the central title from logo-white
+  // logo-white dimensions:
+  const meta = await sharp('assets/logo-white.png').metadata();
+  console.log('logo-white:', meta.width, meta.height);
+  
+  // Also create a version without the bottom-right text for the hero title if desired,
+  // or use the full logo as the H1
+}
+extractTitle();

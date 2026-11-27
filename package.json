@@ -1,3 +1,20 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9ce913e3d79ee743ab2c567739dda9640ac02c920b66e97f49f6e063a23db867
-size 416
+{
+  "name": "sandra-de-manuel-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio landing page for bailaora de flamenco Sandra de Manuel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "flamenco",
+    "portfolio",
+    "bailaora",
+    "sandra-de-manuel"
+  ],
+  "author": "Sandra de Manuel",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

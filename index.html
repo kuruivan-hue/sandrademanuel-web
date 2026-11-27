@@ -1,3 +1,715 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f83d6492e8386d4a5641df78d1a055988fc0f26d40d219df532404b01c00fcc3
-size 44638
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sandra de Manuel — Arte Flamenco en Barcelona. Bailaora, docente y creadora de De Raíz Flamenca Arambha. Formada en Sevilla y Jerez. Espectáculos, clases y eventos privados.">
+  <title>Sandra de Manuel — Arte Flamenco | Bailaora, Clases y Eventos</title>
+
+  <!-- Tipografías exclusivas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="assets/logo-white.png">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       CABECERA Y NAVEGACIÓN ARTESANAL
+       ========================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="brand-wrapper" aria-label="Sandra de Manuel — Inicio">
+        <img src="assets/logo-white.png" alt="Logo Sandra de Manuel" class="brand-logo-img">
+        <div class="brand-text-block">
+          <div class="brand-name">Sandra de Manuel</div>
+          <div class="brand-subtitle">Arte Flamenco</div>
+        </div>
+      </a>
+
+      <!-- Navegación limpia sin botón de WhatsApp arriba -->
+      <nav class="desktop-nav" role="navigation" aria-label="Navegación principal">
+        <a href="#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="#espectaculos" class="nav-link">Espectáculos</a>
+        <a href="#clases" class="nav-link">Clases</a>
+        <a href="#galeria" class="nav-link">Galería</a>
+        <a href="#contrataciones" class="nav-link">Contrataciones</a>
+      </nav>
+
+      <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Abrir menú">
+        <span>Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Drawer de navegación móvil -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <img src="assets/logo-white.png" alt="" class="mobile-drawer-logo">
+      <div class="mobile-drawer-brand">Sandra de Manuel</div>
+    </div>
+    <nav class="mobile-links" role="navigation" aria-label="Navegación móvil">
+      <a href="#trayectoria" class="mobile-link">Trayectoria</a>
+      <a href="#espectaculos" class="mobile-link">Espectáculos (Arambha)</a>
+      <a href="#clases" class="mobile-link">Clases & Horarios</a>
+      <a href="#galeria" class="mobile-link">Galería</a>
+      <a href="#contrataciones" class="mobile-link">Contrataciones & Eventos</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20tus%20clases%20o%20espect%C3%A1culos" target="_blank" rel="noopener noreferrer" class="btn-round btn-round-accent w-full">
+        <span>WhatsApp directo</span>
+      </a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <div>Barcelona · Sevilla · Jerez</div>
+      <div style="margin-top: 6px; color: var(--color-blue-light);">De Raíz Flamenca Arambha</div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ==========================================================================
+         1. HERO (VÍDEO DE FONDO + LOGO OFICIAL DIRECTO COMO TÍTULO PROTAGONISTA)
+         ========================================================================== -->
+    <section class="hero-section" id="hero" aria-label="Portada de Sandra de Manuel">
+      <!-- Media de fondo -->
+      <div class="hero-media-wrapper">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          webkit-playsinline
+          poster="assets/photos/hero-poster.jpg"
+          preload="auto"
+          aria-label="Vídeo de Sandra de Manuel bailando flamenco">
+          <source src="assets/videos/hero-loop.mp4" type="video/mp4">
+        </video>
+        <img
+          src="assets/photos/hero-poster.jpg"
+          alt="Sandra de Manuel en el tablao"
+          class="hero-poster-fallback">
+      </div>
+
+      <!-- Fade nocturno morado oscuro -->
+      <div class="hero-fade-overlay" aria-hidden="true"></div>
+
+      <!-- Contenido hero (sin recuadro de badge) -->
+      <div class="container hero-content-layer">
+        <div class="hero-main-block reveal">
+          <!-- Título Hero: El logo oficial de Sandra de Manuel a gran formato -->
+          <h1 class="hero-brand-title" aria-label="Sandra de Manuel — Arte Flamenco">
+            <img src="assets/logo-white.png" alt="Sandra de Manuel — Arte Flamenco" class="hero-brand-logo-img">
+          </h1>
+
+          <p class="hero-lead-text">
+            El pulso del tablao tradicional con una mirada contemporánea, honda y sin límites. Nacida en Barcelona, formada en las cunas de Sevilla y Jerez.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#espectaculos" class="btn-round btn-round-accent">
+              <span>Ver espectáculos</span>
+            </a>
+            <a href="#clases" class="btn-round btn-round-outline">
+              <span>Clases de baile</span>
+            </a>
+            <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20quisiera%20consultar%20sobre%20tus%20servicios%20de%20flamenco" target="_blank" rel="noopener noreferrer" class="btn-round btn-round-whatsapp" aria-label="Contactar por WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.53 2.02.81 3.09.81 3.182 0 5.769-2.587 5.77-5.767 0-3.18-2.587-5.766-5.769-5.766zm8.472 5.766c-.002 4.673-3.801 8.471-8.472 8.471-1.485 0-2.936-.39-4.209-1.127l-4.664 1.223 1.246-4.547c-.812-1.332-1.243-2.871-1.242-4.449.002-4.673 3.801-8.472 8.472-8.472 4.672 0 8.469 3.8 8.469 8.471z"/></svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         2. SECCIÓN / TRAYECTORIA (FOTO CON FRASE INTEGRADA + ESCENARIOS CON GUIÓN)
+         ========================================================================== -->
+    <section class="editorial-section" id="trayectoria" aria-label="Trayectoria y biografía">
+      <div class="container">
+        <div class="editorial-grid">
+          <!-- Columna 1: Retrato con la frase emblemática integrada dentro de la foto -->
+          <div class="portrait-frame reveal">
+            <div class="portrait-inner">
+              <img
+                src="assets/photos/sandra-retrato-perfil.jpg"
+                alt="Retrato de Sandra de Manuel bailando en el tablao"
+                class="portrait-img"
+                loading="lazy">
+              <!-- Frase emblemática integrada dentro de la foto (sin recuadro) -->
+              <div class="portrait-quote-overlay">
+                <p class="portrait-quote-text">“El flamenco es una forma de vida que, a mí, me salvó de perder la mía.”</p>
+                <span class="portrait-quote-author">— Sandra de Manuel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna 2: Biografía, maestros y tablaos -->
+          <div class="editorial-content">
+            <span class="section-tag reveal">Trayectoria</span>
+            <h2 class="editorial-title reveal reveal-delay-1">
+              El flamenco no se elige:<br>
+              <em>él te encuentra y echa raíces.</em>
+            </h2>
+
+            <div class="editorial-bio-text reveal reveal-delay-2">
+              <p class="bio-intro">
+                Nací en Barcelona y mi encuentro con este arte llegó a los 23 años. Siempre he sentido que el flamenco no es algo que uno elija, él te encuentra, deja una semilla en tu interior y va echando raíces hasta convertirse en una parte esencial de quien eres.
+              </p>
+
+              <div class="editorial-block">
+                <h3 class="editorial-subtitle">Formación y mentores</h3>
+                
+                <p>
+                  <strong>Barcelona:</strong> Inicié en la Escuela de <em>La Tani</em>, una mujer llena de sabiduría y pasión. He tenido la fortuna no sólo de dar mis primeros pasos a su lado si no de llenarme de su entrega. Cerca de ella aprendí que el flamenco se cocina a fuego lento y tiene sus tiempos.
+                </p>
+                <p>
+                  <em>Marina González</em> y <em>Mariana Martínez</em> también fueron pilares fundamentales, tanto en lo artístico como en lo personal. Son dos grandes artistas con muchísimo conocimiento y personas con una calidad humana especial. Mariana, la cual me ha acompañado en procesos muy difíciles, me inspiró a continuar mi aprendizaje en Sevilla y Jerez, acercándome a las raíces del flamenco.
+                </p>
+                <p>
+                  <strong>Sevilla y Jerez:</strong> Cada vez que voy acudo a estos dos maestros entregados al flamenco: <em>José Manuel “El Oruco”</em> y <em>Miguel Ángel Heredia</em>. Uso la palabra <strong>MAESTROS</strong>, porque su entrega, sus conocimientos y su manera de enseñar son únicas y sacan siempre lo mejor de ti.
+                </p>
+                <p>
+                  Quiero destacar que Miguel Ángel transforma mi baile, mi persona, mi percepción de este arte y me ha enseñado a acercarme al flamenco de una forma mucho más humilde. Siento una gran admiración y respeto por él en todas las facetas de su vida.
+                </p>
+                <p class="bio-gratitude">
+                  Siento un agradecimiento muy íntimo por cada una de las personas mencionadas anteriormente.
+                </p>
+                <p>
+                  Por otro lado, la enseñanza ocupa un lugar importante en mi vida: encuentro un punto casi mágico en observar el proceso de cada persona y ver cómo el flamenco encuentra su lugar en ellas.
+                </p>
+              </div>
+
+              <!-- Escenarios destacados con guiones (sin estrellitas ni cajas) -->
+              <div class="editorial-block">
+                <h3 class="editorial-subtitle">Escenarios destacados</h3>
+                <ul class="venues-editorial-list">
+                  <li>
+                    <span class="venue-bullet">-</span>
+                    <div>
+                      <strong>Teatre Nacional de Catalunya</strong> — Participación en el espectáculo <em>La Capitana</em>.
+                    </div>
+                  </li>
+                  <li>
+                    <span class="venue-bullet">-</span>
+                    <div>
+                      <strong>Tablaos y clubes</strong> — Tarantos, City Hall, Tablao de Carmen, Robadors 23, Jazz Sí Club y Flamenco Laietana.
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. SECCIÓN / ESPECTÁCULOS: DE RAÍZ FLAMENCA ARAMBHA
+         ========================================================================== -->
+    <section class="shows-section" id="espectaculos" aria-label="Proyecto De Raíz Flamenca Arambha">
+      <div class="container">
+        <div class="shows-header reveal">
+          <span class="section-tag section-tag-blue">Espectáculos & Proyecto Escénico</span>
+          <h2 class="section-title">
+            Flamenco de Raíz<br>
+            <em>los domingos al mediodía.</em>
+          </h2>
+          <div class="project-badge">De Raíz Flamenca Arambha</div>
+        </div>
+
+        <div class="project-main-grid">
+          <!-- Columna narrativa del proyecto -->
+          <div class="project-narrative reveal">
+            <p class="project-lead">
+              Mi gran amiga <strong>Vanesa</strong> y yo somos dos bailaoras unidas por una misma manera de entender y vivir el flamenco: desde el respeto a sus raíces, con una mirada abierta y, sobre todo, cercana. Porque así ha sido siempre el flamenco: un arte que nace del encuentro, de la expresión y de compartir.
+            </p>
+            <p>
+              Nuestro proyecto parte de una inquietud compartida: acercar el flamenco tradicional y de raíz a un <strong>espacio diurno</strong> que recupere esa manera de vivir y compartir el flamenco que históricamente han representado las <em>peñas flamencas</em> en Andalucía.
+            </p>
+            <p>
+              Un espacio alrededor del cante, el baile y la guitarra, donde artistas y público puedan encontrarse y disfrutar de una forma próxima y natural, dejando a un lado las florituras innecesarias y el enfoque puramente comercial.
+            </p>
+
+            <div class="inspiration-box">
+              <h3 class="inspiration-title">Nuestra inspiración</h3>
+              <p>
+                Las peñas flamencas han sido históricamente espacios fundamentales para la difusión y transmisión del flamenco. Lugares de reunión donde artistas y aficionados comparten el arte, la escucha y la afición, y donde diferentes generaciones pueden acercarse a la tradición.
+              </p>
+              <p>
+                <strong>De Raíz Flamenca Arambha</strong> recoge ese espíritu sin pretender reproducir una peña andaluza, trasladándolo a Barcelona y adaptándolo a nuestro contexto.
+              </p>
+              <p>
+                Nuestra propuesta incorpora un elemento esencial: el <strong>flamenco diurno, especialmente al mediodía</strong>. Te invitamos a compartir una experiencia flamenca íntima y cercana, en una pequeña cueva en el corazón del Born, inspirada en el encanto de las cuevas del Sacromonte.
+              </p>
+              <p class="cueva-experience">
+                Cante, baile y guitarra se encuentran en un ambiente acogedor, donde el flamenco se vive de cerca, sin artificios y con el respeto y la pasión por sus raíces.
+              </p>
+            </div>
+
+            <!-- Enlace al Instagram del proyecto Arambha y reserva -->
+            <div class="project-links-block">
+              <a href="https://www.instagram.com/deraizflamencaarambha/" target="_blank" rel="noopener noreferrer" class="arambha-instagram-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                <span>@deraizflamencaarambha ↗</span>
+              </a>
+
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20quiero%20reservar%20mi%20entrada%20para%20Flamenco%20de%20Ra%C3%ADz%20los%20domingos%20al%20mediod%C3%ADa%20en%20El%20Born" target="_blank" rel="noopener noreferrer" class="btn-round btn-round-accent btn-round-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.53 2.02.81 3.09.81 3.182 0 5.769-2.587 5.77-5.767 0-3.18-2.587-5.766-5.769-5.766zm8.472 5.766c-.002 4.673-3.801 8.471-8.472 8.471-1.485 0-2.936-.39-4.209-1.127l-4.664 1.223 1.246-4.547c-.812-1.332-1.243-2.871-1.242-4.449.002-4.673 3.801-8.472 8.472-8.472 4.672 0 8.469 3.8 8.469 8.471z"/></svg>
+                <span>Venta de Entradas · WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna visual: Fotos de la carpeta Arambha -->
+          <div class="project-gallery reveal reveal-delay-1">
+            <figure class="show-media-card card-featured" tabindex="0" role="button" aria-label="Ampliar fotografía de De Raíz Flamenca Arambha">
+              <img src="assets/photos/arambha-cuadro-completo.jpg" alt="Cuadro de De Raíz Flamenca Arambha en la cueva con Sandra, Vanesa, cante y guitarra" loading="lazy">
+            </figure>
+
+            <div class="show-media-duo">
+              <figure class="show-media-card" tabindex="0" role="button" aria-label="Ampliar fotografía de Sandra y Vanesa bailando">
+                <img src="assets/photos/arambha-sandra-vanesa-baile.jpg" alt="Sandra y Vanesa bailando juntas en el espectáculo" loading="lazy">
+              </figure>
+              <figure class="show-media-card" tabindex="0" role="button" aria-label="Ampliar fotografía de baile con mantón">
+                <img src="assets/photos/arambha-vanesa-manton.jpg" alt="Vanesa bailando con mantón y Sandra acompañando con palmas" loading="lazy">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. SECCIÓN / FORMACIÓN & PEDAGOGÍA (BORDES AFILADOS + DÍA Y HORA EN GRANDE)
+         ========================================================================== -->
+    <section class="classes-section" id="clases" aria-label="Clases de baile flamenco y sevillanas">
+      <div class="container">
+        <div class="classes-header reveal">
+          <span class="section-tag">Formación & Pedagogía</span>
+          <h2 class="section-title">
+            Aprender el compás,<br>
+            <em>despertar tu estilo propio.</em>
+          </h2>
+          <p class="section-lead-copy">
+            Clases regulares y sesiones particulares en Barcelona. Un espacio acogedor donde el flamenco se cocina a fuego lento, con respeto a su técnica y cercanía humana.
+          </p>
+        </div>
+
+        <!-- Rejilla de Horarios: Cuadros grandes con bordes afilados y día/hora en grande bajo el título -->
+        <div class="schedule-grid reveal reveal-delay-1">
+          <!-- Tarjeta 1: Lunes -->
+          <div class="schedule-card sharp-card">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Recursos, Pasos & Estilo Personal</h3>
+              <div class="schedule-datetime-large">Lunes · 20:15 a 21:15</div>
+              <p class="schedule-desc">
+                Dirigida a quienes ya bailan y quieren seguir creciendo con nuevos recursos técnicos y un sello propio. Trabajaremos figuras como el círculo, de 4, de 3...
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Nivel Medio / Avanzado</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20los%20Lunes%20de%2020:15%20a%2021:15%20(Recursos%20y%20estilo)" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar clase de los Lunes por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 2: Martes (Perfeccionamiento Sevillanas) -->
+          <div class="schedule-card sharp-card">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Perfeccionamiento de Sevillanas</h3>
+              <div class="schedule-datetime-large">Martes · 19:30 a 20:30</div>
+              <p class="schedule-desc">
+                Especialmente diseñada para personas que conocen las sevillanas pero nunca las aprendieron bien o desean pulir colocación, compás y limpieza.
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Perfeccionamiento</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20los%20Martes%20de%2019:30%20a%2020:30%20(Sevillanas)" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar clase de Sevillanas por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 3: Martes (Inicial) -->
+          <div class="schedule-card sharp-card">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Flamenco · Nivel Inicial</h3>
+              <div class="schedule-datetime-large">Martes · 20:30 a 21:30</div>
+              <p class="schedule-desc">
+                Tus primeros pasos en el flamenco desde la base: colocación corporal, braceo, compás, zapateado inicial y la escucha del cante.
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Iniciación</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20los%20Martes%20de%2020:30%20a%2021:30%20(Nivel%20Inicial)" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar clase de Nivel Inicial por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 4: Viernes Mañana (Sevillanas abanico) -->
+          <div class="schedule-card sharp-card">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Sevillanas con Abanico</h3>
+              <div class="schedule-datetime-large">Viernes · 10:00 a 11:00</div>
+              <p class="schedule-desc">
+                Elegancia, compás y dominio del abanico aplicado a las sevillanas. Coordinación, giros y expresión sobre el compás.
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Complementos</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20los%20Viernes%20de%2010:00%20a%2011:00%20(Sevillanas%20abanico)" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar clase de Sevillanas con abanico por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 5: Viernes Tarde (Profundización) -->
+          <div class="schedule-card sharp-card">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Profundización: Abanico, Mantón & Figuras</h3>
+              <div class="schedule-datetime-large">Viernes · 18:15 a 19:15</div>
+              <p class="schedule-desc">
+                Clase para profundizar en el lenguaje flamenco. Trabajo con complementos: manejo de mantón de Manila, abanico y figuras coreográficas.
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Avanzado & Elementos</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20los%20Viernes%20de%2018:15%20a%2019:15%20(Abanico,%20mant%C3%B3n)" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar clase de Profundización por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 6: Viernes Mañana (Bulería) -->
+          <div class="schedule-card sharp-card schedule-card-featured">
+            <div class="schedule-card-top">
+              <h3 class="schedule-title">Bulería Multinivel</h3>
+              <div class="schedule-datetime-large">FLAMENCO · Viernes 10:00 a 11:00</div>
+              <p class="schedule-desc">
+                El compás rey de la fiesta flamenca. Remates, llamadas, pataítas y el juego de improvisación para entrar y salir con soltura y disfrute.
+              </p>
+            </div>
+            <div class="schedule-footer">
+              <span class="schedule-tag">Multinivel · Fiesta</span>
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20interesa%20la%20clase%20de%20Buler%C3%ADa%20Multinivel%20los%20Viernes" target="_blank" rel="noopener noreferrer" class="schedule-btn" aria-label="Consultar Bulería Multinivel por WhatsApp">
+                Consultar por WhatsApp →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clases Particulares con bordes afilados y separación con "|" -->
+        <div class="private-classes-card sharp-card reveal reveal-delay-2">
+          <div class="private-card-content">
+            <span class="private-tag">Atención 100% Exclusiva</span>
+            <h3 class="private-title">Clases Particulares</h3>
+            <p class="private-text">
+              Trabajo de forma personalizada, adaptándome a tu ritmo, tus necesidades técnicas o la preparación de montajes específicos para audiciones o escenario.
+            </p>
+            <div class="private-features">
+              <span>Horarios flexibles</span>
+              <span class="sep">|</span>
+              <span>Corrección técnica al milímetro</span>
+              <span class="sep">|</span>
+              <span>Estudio privado en Barcelona</span>
+            </div>
+          </div>
+          <div class="private-card-action">
+            <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20gustar%C3%ADa%20consultar%20sobre%20tus%20clases%20particulares" target="_blank" rel="noopener noreferrer" class="btn-round btn-round-accent">
+              <span>Consultar por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. SECCIÓN / GALERÍA: LA VERDAD DEL DIRECTO (TODAS LAS FOTOS NAVEGABLES)
+         ========================================================================== -->
+    <section class="gallery-section" id="galeria" aria-label="Galería fotográfica interactiva">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <div>
+            <span class="section-tag">Galería</span>
+            <h2 class="section-title">
+              La verdad del directo.
+            </h2>
+          </div>
+          <!-- Controles de navegación de la galería para pasar todas las fotos -->
+          <div class="gallery-nav-controls">
+            <button type="button" class="gallery-ctrl-btn" id="galleryPrevBtn" aria-label="Foto anterior">
+              <span>← Anterior</span>
+            </button>
+            <span class="gallery-counter" id="galleryCounter" aria-live="polite">01 / 15</span>
+            <button type="button" class="gallery-ctrl-btn" id="galleryNextBtn" aria-label="Foto siguiente">
+              <span>Siguiente →</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Visor principal interactivo de fotos -->
+        <div class="gallery-slider-viewport reveal reveal-delay-1">
+          <div class="gallery-main-display" id="galleryMainDisplay" tabindex="0" role="button" aria-label="Ampliar fotografía a pantalla completa">
+            <img src="assets/photos/gallery/galeria-01.jpg" alt="Sandra de Manuel en directo" class="gallery-featured-img" id="galleryFeaturedImg">
+            <div class="gallery-zoom-hint">
+              <span>Clic para ampliar ↗</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tira interactiva con todas las 15 fotos de la carpeta para pasar y explorar -->
+        <div class="gallery-filmstrip-wrapper reveal reveal-delay-2">
+          <div class="gallery-filmstrip-track" id="galleryFilmstripTrack" role="tablist" aria-label="Miniaturas de la galería">
+            <!-- 15 miniaturas generadas dinámicamente o estructuradas para navegación instantánea -->
+            <button type="button" class="filmstrip-thumb is-active" data-index="0" aria-label="Ver foto 1">
+              <img src="assets/photos/gallery/galeria-01.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="1" aria-label="Ver foto 2">
+              <img src="assets/photos/gallery/galeria-02.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="2" aria-label="Ver foto 3">
+              <img src="assets/photos/gallery/galeria-03.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="3" aria-label="Ver foto 4">
+              <img src="assets/photos/gallery/galeria-04.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="4" aria-label="Ver foto 5">
+              <img src="assets/photos/gallery/galeria-05.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="5" aria-label="Ver foto 6">
+              <img src="assets/photos/gallery/galeria-06.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="6" aria-label="Ver foto 7">
+              <img src="assets/photos/gallery/galeria-07.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="7" aria-label="Ver foto 8">
+              <img src="assets/photos/gallery/galeria-08.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="8" aria-label="Ver foto 9">
+              <img src="assets/photos/gallery/galeria-09.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="9" aria-label="Ver foto 10">
+              <img src="assets/photos/gallery/galeria-10.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="10" aria-label="Ver foto 11">
+              <img src="assets/photos/gallery/galeria-11.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="11" aria-label="Ver foto 12">
+              <img src="assets/photos/gallery/galeria-12.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="12" aria-label="Ver foto 13">
+              <img src="assets/photos/gallery/galeria-13.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="13" aria-label="Ver foto 14">
+              <img src="assets/photos/gallery/galeria-14.jpg" alt="" loading="lazy">
+            </button>
+            <button type="button" class="filmstrip-thumb" data-index="14" aria-label="Ver foto 15">
+              <img src="assets/photos/gallery/galeria-15.jpg" alt="" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. SECCIÓN / CONTRATACIONES & EVENTOS
+         ========================================================================== -->
+    <section class="booking-section" id="contrataciones" aria-label="Contrataciones para eventos y espectáculos">
+      <div class="container">
+        <div class="booking-grid">
+          <!-- Bloque editorial izquierdo -->
+          <div class="booking-copy reveal">
+            <span class="section-tag section-tag-blue">Contrataciones & Propuestas</span>
+            <h2 class="section-title">
+              Lleva el arte flamenco<br>
+              <em>a tu celebración o evento.</em>
+            </h2>
+
+            <div class="booking-text-block">
+              <p class="booking-lead">
+                Desde <strong>Sandra de Manuel – Arte Flamenco</strong>, coordinamos tu evento con una propuesta artística adaptada a tu necesidad.
+              </p>
+              <p>
+                Eventos privados, bodas, bautizos, comuniones, celebraciones familiares, encuentros de empresa o para cualquier persona que quiera acercar este arte a su entorno.
+              </p>
+            </div>
+
+            <!-- Canales directos de contacto -->
+            <div class="booking-direct-cards">
+              <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20quiero%20solicitar%20presupuesto%20para%20un%20evento%20o%20espect%C3%A1culo" target="_blank" rel="noopener noreferrer" class="direct-contact-item">
+                <div class="direct-icon direct-icon-wa">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.53 2.02.81 3.09.81 3.182 0 5.769-2.587 5.77-5.767 0-3.18-2.587-5.766-5.769-5.766zm8.472 5.766c-.002 4.673-3.801 8.471-8.472 8.471-1.485 0-2.936-.39-4.209-1.127l-4.664 1.223 1.246-4.547c-.812-1.332-1.243-2.871-1.242-4.449.002-4.673 3.801-8.472 8.472-8.472 4.672 0 8.469 3.8 8.469 8.471z"/></svg>
+                </div>
+                <div>
+                  <div class="direct-label">WhatsApp Directo</div>
+                  <div class="direct-value">Conversar por WhatsApp</div>
+                </div>
+                <span class="direct-arrow">→</span>
+              </a>
+
+              <a href="https://www.instagram.com/sandrademanuel_bailaora/#" target="_blank" rel="noopener noreferrer" class="direct-contact-item">
+                <div class="direct-icon direct-icon-ig">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </div>
+                <div>
+                  <div class="direct-label">Instagram Oficial</div>
+                  <div class="direct-value">@sandrademanuel_bailaora</div>
+                </div>
+                <span class="direct-arrow">→</span>
+              </a>
+
+              <a href="mailto:sandrademanuelbailaora@gmail.com" class="direct-contact-item">
+                <div class="direct-icon direct-icon-mail">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+                <div>
+                  <div class="direct-label">Correo Electrónico</div>
+                  <div class="direct-value">sandrademanuelbailaora@gmail.com</div>
+                </div>
+                <span class="direct-arrow">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulario elegante de contratación -->
+          <div class="booking-form-wrapper reveal reveal-delay-1">
+            <div class="booking-card">
+              <h3 class="booking-card-title">Solicitar Presupuesto o Información</h3>
+              <p class="booking-card-desc">Rellena los datos y Sandra se pondrá en contacto contigo a la mayor brevedad.</p>
+
+              <form id="bookingForm" class="custom-form">
+                <div class="form-field">
+                  <label for="formName" class="form-label">Nombre completo *</label>
+                  <input type="text" id="formName" class="form-input-round" required placeholder="Tu nombre y apellidos">
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="formPhone" class="form-label">Teléfono *</label>
+                    <input type="tel" id="formPhone" class="form-input-round" required placeholder="Teléfono de contacto">
+                  </div>
+                  <div class="form-field">
+                    <label for="formEmail" class="form-label">Correo electrónico *</label>
+                    <input type="email" id="formEmail" class="form-input-round" required placeholder="tu@correo.com">
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="formType" class="form-label">Tipo de servicio o evento</label>
+                  <select id="formType" class="form-select-round">
+                    <option value="Evento Privado / Boda / Celebración">Evento Privado / Boda / Celebración familiar</option>
+                    <option value="Encuentro de Empresa / Corporativo">Encuentro de Empresa / Corporativo</option>
+                    <option value="Clases Regulares / Particulares">Clases Regulares / Particulares</option>
+                    <option value="Reserva De Raíz Flamenca Arambha">Reserva De Raíz Flamenca Arambha (El Born)</option>
+                    <option value="Festival / Teatro / Gira">Festival / Teatro / Gira</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="formMsg" class="form-label">Mensaje o detalles *</label>
+                  <textarea id="formMsg" class="form-textarea-round" rows="4" required placeholder="Cuéntanos fechas previstas, lugar o cualquier consulta..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-round btn-round-accent w-full">
+                  <span>Enviar mensaje</span>
+                </button>
+
+                <div class="form-feedback" id="formFeedback" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. CIERRE & PIE DE PÁGINA
+         ========================================================================== -->
+    <footer class="site-closing-footer">
+      <div class="container footer-content-layer">
+        <div class="footer-top-row">
+          <div class="footer-brand">
+            <img src="assets/logo-white.png" alt="Logo Sandra de Manuel" class="footer-logo-img">
+            <div>
+              <div class="footer-brand-name">Sandra de Manuel</div>
+              <div class="footer-brand-sub">Arte Flamenco · Barcelona · Sevilla · Jerez</div>
+            </div>
+          </div>
+
+          <div class="footer-links-row">
+            <a href="#trayectoria">Trayectoria</a>
+            <a href="#espectaculos">Espectáculos</a>
+            <a href="#clases">Clases</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contrataciones">Contrataciones</a>
+            <a href="https://www.instagram.com/sandrademanuel_bailaora/#" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a href="https://www.instagram.com/deraizflamencaarambha/" target="_blank" rel="noopener noreferrer">@deraizflamencaarambha ↗</a>
+            <a href="https://wa.me/34646364554" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom-row">
+          <div>© 2026 Sandra de Manuel. Todos los derechos reservados.</div>
+          <div class="footer-creators">De Raíz Flamenca Arambha · Barcelona</div>
+          <div><a href="#hero" class="back-top-link">Volver al inicio ↑</a></div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==========================================================================
+       WIDGET FLOTANTE DE WHATSAPP DIRECTO
+       ========================================================================== -->
+  <aside class="floating-whatsapp-widget" aria-label="Contacto directo por WhatsApp">
+    <a href="https://wa.me/34646364554?text=Hola%20Sandra,%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20tus%20clases%20o%20espect%C3%A1culos" target="_blank" rel="noopener noreferrer" class="floating-wa-btn" title="Contactar con Sandra de Manuel por WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.53 2.02.81 3.09.81 3.182 0 5.769-2.587 5.77-5.767 0-3.18-2.587-5.766-5.769-5.766zm8.472 5.766c-.002 4.673-3.801 8.471-8.472 8.471-1.485 0-2.936-.39-4.209-1.127l-4.664 1.223 1.246-4.547c-.812-1.332-1.243-2.871-1.242-4.449.002-4.673 3.801-8.472 8.472-8.472 4.672 0 8.469 3.8 8.469 8.471z"/></svg>
+      <span class="floating-wa-label">WhatsApp</span>
+    </a>
+  </aside>
+
+  <!-- ==========================================================================
+       WIDGET FLOTANTE DE MÚSICA AMBIENTAL
+       ========================================================================== -->
+  <aside class="floating-audio-widget" aria-label="Música de fondo flamenco">
+    <button type="button" class="floating-audio-btn" id="audioToggleBtn" aria-label="Reproducir música ambiental flamenca">
+      <span class="audio-wave-icon" aria-hidden="true">
+        <span class="wave-bar bar-1"></span>
+        <span class="wave-bar bar-2"></span>
+        <span class="wave-bar bar-3"></span>
+      </span>
+      <span class="audio-btn-label" id="audioBtnLabel">Música ambiental</span>
+    </button>
+    <audio id="ambientAudio" loop preload="none">
+      <source src="assets/audio/flamenco-ambient.mp4" type="audio/mp4">
+      <source src="assets/audio/spanish-guitar-chill-instrumental-flamenco-guitar-chillout-ytshorts.savetube.vip.mp4" type="audio/mp4">
+    </audio>
+  </aside>
+
+  <!-- ==========================================================================
+       MODAL LIGHTBOX INTERACTIVO PARA PASAR TODAS LAS 15 FOTOS
+       ========================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+    <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Cerrar modal">
+      ✕
+    </button>
+    <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrevBtn" aria-label="Foto anterior">
+      ‹
+    </button>
+    <button type="button" class="lightbox-nav-btn lightbox-next-btn" id="lightboxNextBtn" aria-label="Foto siguiente">
+      ›
+    </button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-counter-badge" id="lightboxCounterBadge">01 / 15</div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
